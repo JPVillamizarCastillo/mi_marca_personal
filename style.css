@@ -1176,3 +1176,75 @@ body.modal-open {
     margin-bottom: 40px;
   }
 }
+
+/* ===== Nav active link ===== */
+.nav__link.is-active {
+  color: var(--accent);
+}
+
+/* ===== Chismes Page ===== */
+.chismes-hero {
+  padding: 100px 0 40px;
+}
+
+.chismes-hero__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.chismes-hero__subtitle {
+  text-align: center;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chismes {
+  padding: 40px 0 140px;
+}
+
+.chismes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.chismes-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 40px;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.chismes-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive Chismes */
+@media (max-width: 900px) {
+  .chismes-card {
+    padding: 32px;
+  }
+
+  .chismes-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .chismes-card {
+    padding: 28px 24px;
+    border-radius: 16px;
+  }
+}

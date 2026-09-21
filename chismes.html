@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Los Chismes | Juan Pablo Villamizar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Juan Pablo Villamizar" class="logo__img" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <ul class="nav__list">
+          <li><a href="index.html#nosotros" class="nav__link">¿Quién soy?</a></li>
+          <li><a href="reflexiones-financieras.html" class="nav__link">Reflexiones Financieras</a></li>
+          <li><a href="chismes.html" class="nav__link is-active">Chismes</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="btn btn--cta header__cta" id="openContactModal">HABLEMOS</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="chismes-hero">
+      <div class="container">
+        <h1 class="chismes-hero__title">Los Chismes</h1>
+        <p class="chismes-hero__subtitle">Historias reales de gente que pasó de no saber a tener plan claro</p>
+      </div>
+    </section>
+
+    <section class="chismes">
+      <div class="container">
+        <div class="chismes-grid">
+          <!-- Chisme 1: Laura -->
+          <div class="chismes-card">
+            <div class="testimonio-card__header">
+              <div class="testimonio-card__avatar">LC</div>
+              <div class="testimonio-card__info">
+                <div class="testimonio-card__name">
+                  Laura Cardona Arenas
+                  <a href="https://www.linkedin.com/in/laura-cardona-arenas-849a8425b/" target="_blank" rel="noopener noreferrer" class="testimonio-card__linkedin-btn" title="Ver en LinkedIn" aria-label="Ver perfil de Laura en LinkedIn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="testimonio-card__linkedin-icon">
+                      <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                  </a>
+                </div>
+                <div class="testimonio-card__descriptor">Ingeniera Civil<br>Universidad EAFIT</div>
+              </div>
+            </div>
+            <p class="testimonio-card__quote">Antes de tener la asesoría con Juan Pablo no tenía claro absolutamente nada. De hecho, pensaba que las finanzas eran un tema exclusivo de gente mayor y que, a mis 20 años, preocuparme por construir patrimonio todavía no era necesario. Después de la asesoría siento que tengo las herramientas y, sobre todo, la claridad para empezar a trabajar por mis metas financieras.</p>
+            <div class="testimonio-card__date">21 de septiembre de 2026</div>
+          </div>
+
+          <!-- Chisme 2: Natalia -->
+          <div class="chismes-card">
+            <div class="testimonio-card__header">
+              <div class="testimonio-card__avatar">NR</div>
+              <div class="testimonio-card__info">
+                <div class="testimonio-card__name">
+                  Natalia Rojo Giraldo
+                  <a href="https://www.linkedin.com/in/nataliarojogiraldo/" target="_blank" rel="noopener noreferrer" class="testimonio-card__linkedin-btn" title="Ver en LinkedIn" aria-label="Ver perfil de Natalia en LinkedIn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="testimonio-card__linkedin-icon">
+                      <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                  </a>
+                </div>
+                <div class="testimonio-card__descriptor">Profesional en Finanzas<br>Universidad EAFIT</div>
+              </div>
+            </div>
+            <p class="testimonio-card__quote">Antes de la asesoría no tenía claridad sobre cómo organizar mis finanzas personales. Con Juan Pablo logramos estructurar un plan claro. Destaco mucho su paciencia para explicar temas complejos de forma sencilla y brindando una asesoría muy integral.</p>
+            <div class="testimonio-card__date">21 de septiembre de 2026</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <!-- Columna 1: Brand -->
+      <div class="footer__col footer__col--brand">
+        <a href="index.html" class="footer__brand">Juan Pablo Villamizar Castillo</a>
+        <a href="mailto:jpvillamizar@fp.skandia.com.co" class="footer__email">jpvillamizar@fp.skandia.com.co</a>
+      </div>
+
+      <!-- Columna 2: Enlaces principales -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Enlaces</h3>
+        <ul class="footer__list">
+          <li><a href="index.html#nosotros" class="footer__link">¿Quién soy?</a></li>
+          <li><a href="reflexiones-financieras.html" class="footer__link">Reflexiones Financieras</a></li>
+          <li><a href="chismes.html" class="footer__link">Chismes</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Personas (SIN links, solo heading) -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Personas</h3>
+      </div>
+
+      <!-- Columna 4: Legal -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Legal</h3>
+        <ul class="footer__list">
+          <li><a href="politica-tratamiento-datos.html" class="footer__link">Política de Tratamiento de Datos</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="contactModalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+      <button type="button" class="modal__close" id="closeContactModal" aria-label="Cerrar">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <path d="M2 2L16 16M16 2L2 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <h2 class="modal__title" id="contactModalTitle">Ponte en contacto</h2>
+      <p class="modal__subtitle">Cuéntanos sobre tu proyecto y te contactaremos a la brevedad.</p>
+
+      <form class="modal__form" id="contactForm">
+        <div class="form-group">
+          <label for="fullName">Nombre Completo</label>
+          <input type="text" id="fullName" name="fullName" required />
+        </div>
+
+        <div class="form-group">
+          <label for="linkedin">LinkedIn Profile</label>
+          <input type="url" id="linkedin" name="linkedin" placeholder="linkedin.com/in/tu-perfil" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Teléfono</label>
+            <input type="tel" id="phone" name="phone" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">¿Cómo te podemos ayudar?</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+
+        <label class="checkbox-group">
+          <input type="checkbox" id="privacyPolicy" name="privacyPolicy" required />
+          <span>Acepto la <a href="politica-tratamiento-datos.html" target="_blank" rel="noopener" class="inline-link">Política de Tratamiento de Datos Personales</a>.</span>
+        </label>
+
+        <button type="submit" class="btn btn--cta modal__submit">ENVIAR</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('is-open');
+      navToggle.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    const contactModalOverlay = document.getElementById('contactModalOverlay');
+    const openContactModal = document.getElementById('openContactModal');
+    const closeContactModal = document.getElementById('closeContactModal');
+
+    const openModal = () => {
+      contactModalOverlay.classList.add('is-open');
+      document.body.classList.add('modal-open');
+    };
+
+    const closeModal = () => {
+      contactModalOverlay.classList.remove('is-open');
+      document.body.classList.remove('modal-open');
+    };
+
+    openContactModal.addEventListener('click', openModal);
+    closeContactModal.addEventListener('click', closeModal);
+
+    contactModalOverlay.addEventListener('click', (e) => {
+      if (e.target === contactModalOverlay) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && contactModalOverlay.classList.contains('is-open')) {
+        closeModal();
+      }
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn.innerText;
+      submitBtn.innerText = 'ENVIANDO...';
+      submitBtn.disabled = true;
+
+      // Reemplaza esta URL con la tuya de Google Apps Script
+      const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHT7zYtWZRDqIqQ-Z_yzwOs47rKaZ9F3GA0aGe3IZ6wIFYPAkXJtQAMqJR0zdX5Y1I7g/exec';
+
+      const formData = {
+        fullName: document.getElementById('fullName').value,
+        linkedin: document.getElementById('linkedin').value,
+        phone: document.getElementById('phone').value,
+        email: document.getElementById('email').value,
+        message: document.getElementById('message').value
+      };
+
+      fetch(SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData)
+      })
+      .then(() => {
+        alert('¡Gracias! Hemos recibido tu mensaje y te contactaremos pronto.');
+        e.target.reset();
+        closeModal();
+      })
+      .catch((error) => {
+        alert('Hubo un error al enviar el mensaje. Por favor intenta de nuevo.');
+        console.error('Error:', error);
+      })
+      .finally(() => {
+        submitBtn.innerText = originalBtnText;
+        submitBtn.disabled = false;
+      });
+    });
+  </script>
+
+</body>
+</html>
