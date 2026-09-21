@@ -1098,6 +1098,31 @@ body.modal-open {
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.testimonio-card__linkedin-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 4px;
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  color: var(--text-secondary);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.testimonio-card__linkedin-btn:hover {
+  background-color: rgba(14, 165, 165, 0.1);
+  color: var(--accent);
+}
+
+.testimonio-card__linkedin-icon {
+  display: block;
 }
 
 .testimonio-card__descriptor {
