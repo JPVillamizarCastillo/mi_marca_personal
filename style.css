@@ -1248,3 +1248,134 @@ body.modal-open {
     border-radius: 16px;
   }
 }
+
+/* ===== Herramientas ===== */
+.herramientas-hero {
+  padding: 100px 0 40px;
+}
+
+.herramientas-hero__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.herramientas-hero__subtitle {
+  text-align: center;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.herramientas {
+  padding: 40px 0 100px;
+}
+
+.herramientas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.herramienta-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.herramienta-card__title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.herramienta-card__desc {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.herramienta-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.herramienta-form__row + .herramienta-form__row {
+  margin-top: 16px;
+}
+
+.herramienta-resultado {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  min-height: 96px;
+}
+
+.herramienta-resultado p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.herramienta-resultado__lista {
+  display: grid;
+  gap: 14px;
+}
+
+.herramienta-resultado__lista > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.herramienta-resultado__lista dt {
+  color: var(--text-secondary);
+}
+
+.herramienta-resultado__lista dd {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--accent-hover);
+  font-variant-numeric: tabular-nums;
+}
+
+.herramientas-aviso {
+  margin-top: 32px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .herramientas-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .herramienta-card {
+    padding: 28px 24px;
+    border-radius: 16px;
+  }
+
+  .herramienta-form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .herramienta-resultado__lista > div {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
